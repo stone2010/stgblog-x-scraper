@@ -10,5 +10,5 @@
   "dependencies": {
     "@supabase/supabase-js": "^2.107.0"
   },
-  "license": "LicenseRef-MITNC-1.0"
+  "license": "Apache-2.0"
 }
